@@ -1,0 +1,27 @@
+# ANDHRA PRADESH STATE BOARD - CLASS 6 & 7 SYLLABUS
+## Class 6 Mathematics & Science
+Number System:
+The Indian system uses ones, tens, hundreds, thousands, ten thousands, lakhs, ten lakhs, and crores.
+The International system uses ones, tens, hundreds, thousands, ten thousands, hundred thousands, millions, ten millions, and billions.
+1 million is equal to 10 lakhs in the Indian system. 1 crore is equal to 10 millions.
+Whole numbers include zero and natural numbers: {0, 1, 2, 3...}.
+Fractions represent equal parts of a whole. A proper fraction has numerator less than denominator. An improper fraction has numerator greater than or equal to denominator.
+
+Our Food & Components:
+Carbohydrates and fats are energy-giving foods.
+Proteins are body-building foods needed for growth and tissue repair.
+Vitamins and minerals are protective foods that protect our body from diseases.
+Vitamin A deficiency causes night blindness. Vitamin C deficiency causes scurvy. Vitamin D deficiency causes rickets. Iron deficiency causes anemia.
+
+## Class 7 Mathematics & Science
+Integers:
+Multiplication of two positive integers or two negative integers gives a positive integer: (-a) * (-b) = +ab.
+Multiplication of a positive and a negative integer gives a negative integer: (+a) * (-b) = -ab.
+Additive inverse of an integer a is -a. The additive identity is 0.
+
+Heat & Temperature:
+Heat is thermal energy flowing from high temperature to low temperature.
+Temperature is measured in Celsius (°C), Fahrenheit (°F), or Kelvin (K).
+Clinical thermometers measure body temperature with a range of 35°C to 42°C (94°F to 108°F). Normal human body temperature is 37°C (98.6°F).
+Three modes of heat transfer: Conduction (in solids), Convection (in fluids), and Radiation (electromagnetic waves without medium).
+Acids turn blue litmus red. Bases turn red litmus blue. Litmus, turmeric, and China rose are natural indicators.

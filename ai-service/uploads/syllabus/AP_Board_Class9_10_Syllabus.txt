@@ -1,0 +1,36 @@
+# ANDHRA PRADESH STATE BOARD - CLASS 9 & 10 (SSC) SYLLABUS
+## Class 9 Mathematics & Physical Science
+Real Numbers & Polynomials:
+Real numbers consist of rational numbers and irrational numbers.
+Irrational numbers cannot be written as p/q (e.g. √2, √3, √5, π). Their decimal expansion is non-terminating and non-recurring.
+A polynomial in one variable x is an algebraic expression of the form a_n*x^n + ... + a_1*x + a_0.
+Remainder Theorem: If a polynomial p(x) is divided by (x - a), the remainder is p(a).
+
+Laws of Motion:
+Newton's First Law: An object remains in a state of rest or of uniform motion in a straight line unless compelled to change that state by an applied force. Also called the Law of Inertia.
+Newton's Second Law: The rate of change of momentum of an object is proportional to the applied unbalanced force in the direction of force. Formula: F = ma (Force = mass * acceleration).
+Newton's Third Law: To every action there is an equal and opposite reaction. Examples: rocket propulsion, recoil of a gun.
+Momentum: p = mv (product of mass and velocity). Unit: kg m/s.
+
+## Class 10 (SSC) Mathematics & Physical Science
+Real Numbers & Trigonometry:
+Euclid's Division Lemma: Given positive integers a and b, there exist unique integers q and r satisfying a = bq + r, where 0 <= r < b.
+Fundamental Theorem of Arithmetic: Every composite number can be expressed as a product of primes uniquely.
+Trigonometric Ratios:
+sin θ = Opposite / Hypotenuse
+cos θ = Adjacent / Hypotenuse
+tan θ = Opposite / Adjacent
+Trigonometric Identities:
+1. sin²θ + cos²θ = 1
+2. 1 + tan²θ = sec²θ (or sec²θ - tan²θ = 1)
+3. 1 + cot²θ = cosec²θ (or cosec²θ - cot²θ = 1)
+Values: sin 0° = 0, sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2, sin 90° = 1.
+tan 45° = 1.
+
+Electricity & Ohm's Law:
+Electric current (I) is the rate of flow of electric charges. Formula: I = Q / t (Unit: Ampere, A).
+Potential difference (V) is work done per unit charge: V = W / Q (Unit: Volt, V).
+Ohm's Law: At constant temperature, the electric current passing through a conductor is directly proportional to the potential difference across its ends: V = IR.
+Resistance (R) unit is Ohm (Ω).
+Series connection: R_eq = R1 + R2 + R3.
+Parallel connection: 1/R_eq = 1/R1 + 1/R2 + 1/R3.

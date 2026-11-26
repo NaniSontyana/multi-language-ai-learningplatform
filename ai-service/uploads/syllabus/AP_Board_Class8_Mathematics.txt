@@ -1,0 +1,48 @@
+# ANDHRA PRADESH STATE BOARD - CLASS 8 MATHEMATICS
+## Chapter 1: Rational Numbers (భిన్నాంక సంఖ్యలు)
+
+A rational number is any number that can be expressed as a fraction p/q, where p and q are integers and q is not equal to 0 (q ≠ 0).
+Examples of rational numbers: 1/2, 3/4, -5/3, 7 (which can be written as 7/1), and 0 (which can be written as 0/1).
+5/0 is not a rational number because division by zero is undefined.
+Between any two rational numbers, there are infinitely many rational numbers.
+
+Properties of Rational Numbers:
+1. Closure Property: The sum, difference, and product of two rational numbers is always a rational number.
+2. Commutative Property: For addition, a/b + c/d = c/d + a/b. For multiplication, a/b * c/d = c/d * a/b.
+3. Associative Property: (a/b + c/d) + e/f = a/b + (c/d + e/f).
+4. Distributive Property: a/b * (c/d + e/f) = (a/b * c/d) + (a/b * e/f).
+5. Additive Inverse: The additive inverse of a/b is -a/b because their sum is 0. For example, the additive inverse of -3/5 is 3/5.
+6. Multiplicative Inverse (Reciprocal): The reciprocal of a/b is b/a. The reciprocal of 0 does not exist.
+
+తెలుగు వివరణ (Telugu Explanation):
+భిన్నాంక సంఖ్య అంటే p/q రూపంలో వ్యక్తం చేయగలిగే ఏదైనా సంఖ్య, ఇక్కడ p మరియు q పూర్ణాంకాలు మరియు q ≠ 0.
+ఉదాహరణకు 1/2, 3/4, 7, 0 మొదలైనవి భిన్నాంక సంఖ్యలు. ఏదైనా రెండు భిన్నాంక సంఖ్యల మధ్య అనంతమైన భిన్నాంక సంఖ్యలు ఉంటాయి.
+-3/5 యొక్క సంకలన విలోమం 3/5 అవుతుంది ఎందుకంటే (-3/5) + (3/5) = 0.
+
+---
+
+## Chapter 2: Linear Equations in One Variable (ఒకే చరరాశిలో రేఖీయ సమీకరణాలు)
+
+A linear equation in one variable is an equation of the form ax + b = c, where a, b, c are real numbers and a ≠ 0.
+Solving linear equations requires performing the same mathematical operations on both sides of the equation to isolate the variable.
+Example 1: Solve 2x + 5 = 13
+Step 1: Subtract 5 from both sides: 2x = 13 - 5 = 8.
+Step 2: Divide both sides by 2: x = 8 / 2 = 4.
+
+Example 2: Solve 3x - 7 = 14
+Step 1: Add 7 to both sides: 3x = 14 + 7 = 21.
+Step 2: Divide both sides by 3: x = 21 / 3 = 7.
+
+తెలుగు వివరణ (Telugu Explanation):
+ఒకే చరరాశి ఉన్న రేఖీయ సమీకరణం ax + b = c రూపంలో ఉంటుంది. చరరాశి విలువ కనుగొనడానికి రెండు వైపులా సమాన గణిత చర్యలు చేస్తాము.
+ఉదాహరణ: 2x + 5 = 13 అయితే 2x = 8, కావున x = 4.
+
+---
+
+## Chapter 6: Squares and Square Roots (వర్గాలు మరియు వర్గమూలాలు)
+
+If a natural number m can be expressed as n^2, where n is also a natural number, then m is a square number or perfect square.
+Examples: 1^2 = 1, 2^2 = 4, 3^2 = 9, 4^2 = 16, 5^2 = 25, 6^2 = 36, 7^2 = 49, 8^2 = 64, 9^2 = 81, 10^2 = 100.
+Square root is the inverse operation of squaring. The symbol for square root is √.
+√4 = 2, √9 = 3, √16 = 4, √25 = 5, √36 = 6, √49 = 7, √64 = 8, √81 = 9, √100 = 10.
+Square roots can be found by prime factorization method or long division method.

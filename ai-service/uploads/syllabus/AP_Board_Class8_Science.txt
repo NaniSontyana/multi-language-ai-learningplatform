@@ -1,0 +1,56 @@
+# ANDHRA PRADESH STATE BOARD - CLASS 8 SCIENCE
+## Chapter 11: Force and Pressure (బలం మరియు పీడనం)
+
+What is Force?
+A push or a pull on an object is called a force. Force has both magnitude and direction.
+SI Unit of Force: Newton (N).
+Effects of Force:
+1. Force can make an object move from rest.
+2. Force can change the speed of a moving object.
+3. Force can change the direction of motion of an object.
+4. Force can change the shape of an object (e.g. compressing clay or rubber).
+
+Types of Forces:
+1. Contact Forces: Muscular force, Frictional force.
+2. Non-contact Forces: Gravitational force, Magnetic force, Electrostatic force.
+
+What is Pressure?
+Pressure is defined as the force acting per unit area of a surface on which it acts.
+Mathematical Formula: Pressure = Force / Area (P = F / A)
+SI Unit of Pressure: Pascal (Pa), where 1 Pa = 1 Newton / meter^2 (1 N/m^2).
+
+Daily Life Examples of Pressure:
+1. A sharp knife has a very small contact area at the cutting edge, creating greater pressure for the same applied force, allowing it to cut easily.
+2. Camels can walk easily on loose desert sand because they have broad, wide feet. Large surface area reduces the pressure exerted on the sand.
+3. Shoulder bags have broad straps so that the weight of the bag falls over a larger surface area on the shoulder, exerting less pressure.
+4. The atmospheric pressure at sea level is approximately 101,325 Pascals (1 atmosphere).
+
+తెలుగు వివరణ (Telugu Explanation):
+బలం అంటే ఏమిటి?
+వస్తువును నెట్టడం లేదా లాగడాన్ని బలం అంటారు. బల ప్రమాణం న్యూటన్ (N).
+పీడనం అంటే ఏమిటి?
+ప్రమాణ వైశాల్యంపై లంబంగా పనిచేసే బలాన్ని పీడనం అంటారు.
+సూత్రం: పీడనం = బలం / వైశాల్యం (P = F / A).
+పీడన ప్రమాణం పాస్కల్ (Pa).
+పదునైన కత్తికి తక్కువ వైశాల్యం ఉండడం వల్ల ఎక్కువ పీడనం కలిగి సులభంగా కోస్తుంది.
+ఒంటెలకు వెడల్పాటి పాదాలు ఉండడం వల్ల ఇసుకపై తక్కువ పీడనం పడి సులభంగా నడవగలవు.
+
+---
+
+## Chapter 2: Microorganisms: Friend and Foe (సూక్ష్మజీవులు: మిత్రులు మరియు శత్రువులు)
+
+Microorganisms are tiny organisms that cannot be seen with naked eyes and can only be seen through a microscope.
+Major groups of microorganisms:
+1. Bacteria (బాక్టీరియా)
+2. Fungi (శిలీంధ్రాలు)
+3. Protozoa (ప్రోటోజోవా)
+4. Algae (ఆల్గే / శైవలాలు)
+Viruses are also microscopic but reproduce only inside the host organism cells.
+Beneficial Microorganisms (Friends):
+- Lactobacillus bacteria converts milk into curd.
+- Yeast is used in commercial baking for bread and cakes and production of alcohol by fermentation.
+- Penicillium is a fungus used to produce the antibiotic Penicillin discovered by Alexander Fleming.
+Harmful Microorganisms (Foes):
+- Disease-causing microorganisms are called pathogens.
+- Female Anopheles mosquito transmits malaria parasite (Plasmodium).
+- Female Aedes mosquito carries Dengue virus.
